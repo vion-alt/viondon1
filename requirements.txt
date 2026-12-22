@@ -1,0 +1,5 @@
+discord.py-self>=2.0
+requests
+gTTS
+imageio-ffmpeg
+yt-dlp

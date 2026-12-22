@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/
+cookies.txt
+proxies.txt
+.env
+*.zip
